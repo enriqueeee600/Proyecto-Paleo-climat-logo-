@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Proyecto Escolar</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f5f7;
+}
+.sidebar {
+  height: 100vh;
+  width: 180px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #000000;
+  padding-top: 10px;
+}
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: 14px;
+}
+.sidebar a:hover {
+  background-color: #333333;
+}
+.content {
+  margin-left: 190px;
+  padding: 15px;
+}
+h1 {
+  font-size: 35px;
+  color: white;
+  background-color: #000000;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: left;
+}
+h2 {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #000000;
+  text-align: left;
+}
+p {
+  font-size: 15px;
+  color: #0d364d;
+  margin-bottom: 10px;
+  text-align: justify;
+}
+img {
+  width: 160px;
+  border-radius: 8px;
+  margin: 5px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+.section {
+  display: none;
+}
+.section.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <a href="#" onclick="showSection('inicio')">Inicio</a>
+  <a href="#" onclick="showSection('ciencias')">Ciencias</a>
+  <a href="#" onclick="showSection('matematicas')">Matemáticas</a>
+  <a href="#" onclick="showSection('ingles')">Inglés</a>
+  <a href="#" onclick="showSection('educacion-ambiental')">Ed. Ambiental</a> <!-- ARREGLADO -->
+  <a href="#" onclick="showSection('espanol')">Español</a>
+  <a href="#" onclick="showSection('informatica')">Informática</a>
+  <a href="#" onclick="showSection('fisica')">Ed. Física</a>
+</div>
+<div class="content">
+
+  <!-- SECCIÓN INICIO -->
+  <div id="inicio" class="section active">
+    <h1>Paleoclimatología</h1>
+    <p>La paleoclimatología estudia cómo ha cambiado el clima de la Tierra a lo largo de millones de años...</p>
+    <h2>Importancia</h2>
+    <p>Estudiar los climas antiguos ayuda a comprender...</p>
+    <h2>Métodos de investigación</h2>
+    <p><b>Núcleos de hielo:</b> ...</p>
+    <p><b>Corales fósiles:</b> ...</p>
+    <p><b>Depósitos de polen:</b> ...</p>
+    <p><b>Rocas sedimentarias:</b> ...</p>
+    <img src="https://c.files.bbci.co.uk/F3F2/production/_106205426_get56737.jpg">
+    <img src="https://images.unsplash.com/photo-1515446134809-993c501ca304?ixlib=rb-4.1.0&fm=jpg&q=60&w=3000">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/2012-04-03_16-43-53-amaryllis-sp.jpg">
+    <img src="https://www.worldatlas.com/r/w1200-h630-c1200x630/upload/fa/ec/91/shutterstock-274708658.jpg">
+    <h2>Aplicaciones</h2>
+    <p>Los estudios paleoclimáticos ayudan a entender...</p>
+    <h2>Un hallazgo importante</h2>
+    <p>En Groenlandia se han extraído núcleos de hielo...</p>
+    <h2>Conclusión</h2>
+    <p>La paleoclimatología nos enseña que el clima...</p>
+  </div>
+
+  <!-- SECCIÓN CIENCIAS -->
+  <div id="ciencias" class="section">
+  <h1>Ciencias</h1>
+  <p>En ciencias solo hemos trabajado una guía sobre el cambio climatico y sus efectos.</p>
+
+  <h2>¿Cómo podríamos aplicar la Paleoclimatología en Ciencias Naturales?</h2>
+  <p>La paleoclimatología puede aplicarse en Ciencias Naturales de muchas maneras, ya que nos permite comprender cómo ha cambiado el clima a lo largo de millones de años y cómo estos cambios influyeron en los seres vivos y en la estructura del planeta. A través del estudio de fósiles, sedimentos, anillos de árboles, núcleos de hielo y otros registros naturales, podemos reconstruir ecosistemas pasados y entender cómo las especies se adaptaron o desaparecieron frente a climas extremos.</p>
+
+  <p>En el área de Ciencias Naturales también nos ayuda a analizar fenómenos como las glaciaciones, las extinciones masivas, los cambios en los océanos, la evolución de los paisajes y la distribución de las especies. Con esta información, podemos comparar los cambios naturales del clima con los cambios actuales causados por la actividad humana. Esto permite desarrollar una conciencia ambiental más profunda y entender la importancia del equilibrio climático para la vida en la Tierra.</p>
+
+  <p>Además, la paleoclimatología facilita el trabajo experimental en ciencias mediante simulaciones, análisis de muestras, observación microscópica y modelos que explican cómo los cambios en la temperatura, la atmósfera o los océanos han influido en la biodiversidad. Así, su estudio fortalece habilidades científicas como la observación, la investigación, el análisis de datos y la comprensión de los ciclos naturales.</p>
+
+  <div class="imagenes-materia">
+    <img src="https://conecta.tec.mx/sites/default/files/styles/header_full/public/2022-10/impacto-del-cambio-climatico.webp?itok=edg6jcGm">
+    <img src="https://img.freepik.com/vector-gratis/ilustracion-sequia-dibujada-mano_23-2151316927.jpg?semt=ais_hybrid&w=740&q=80">
+    <img src="https://ciencia.nasa.gov/wp-content/uploads/sites/2/2024/01/efectos-page-triptych.webp">
+  </div>
+</div>
+
+  <!-- SECCIÓN MATEMÁTICAS -->
+  <div id="matematicas" class="section">
+  <h1>Matemáticas</h1>
+  <p>En matematicas hemos trabajado temas desarrollados mediante las olimpiadas Stem, los temas fueron la huella de carbono, Ciudad sostenible, Emisiones de gas,y Buses electrícos y de Diesel .
+
+Ejemplo: en paleoclimatología se aplican modelos matemáticos para calcular variaciones de temperatura o concentraciones de gases a lo largo del tiempo...</p>
+
+  <h2>¿Cómo podemos aplicar las Matemáticas en la Paleoclimatología?</h2>
+  <p>Las matemáticas desempeñan un papel fundamental en la paleoclimatología porque permiten analizar, interpretar y modelar los datos del clima antiguo. A través de ecuaciones, funciones y estadísticas, los científicos pueden reconstruir temperaturas pasadas, niveles de CO₂, cambios en los océanos y patrones climáticos que ocurrieron hace miles o millones de años.</p>
+
+  <p>En paleoclimatología, las matemáticas ayudan a convertir los datos obtenidos de los anillos de árboles, núcleos de hielo, sedimentos y fósiles en gráficos, tendencias y predicciones. Por ejemplo, mediante modelos matemáticos se pueden estimar variaciones de temperatura o calcular tasas de cambio climático durante diferentes periodos históricos.</p>
+
+  <p>Además, se utilizan herramientas matemáticas como regresiones, promedios, series temporales y modelos computacionales para interpretar grandes cantidades de datos climáticos. Gracias a estos cálculos, la ciencia puede comprender cómo fluctuó el clima en el pasado y comparar esos cambios con la situación climática actual.</p>
+
+  <div class="imagenes-materia">
+    <img src="https://leaf-si.com/wp-content/uploads/2023/10/image-23-3.png">
+    <img src="https://media.istockphoto.com/id/1093775006/es/vector/ilustraci%C3%B3n-de-ciudad-amigable-medio-ambiente.jpg?s=612x612&w=0&k=20&c=3nRnRx1lVED_Dm0pv9wyMPHTMrEyQllnWRT--MG-0EM=">
+    <img src="https://www.shutterstock.com/image-vector/carbon-dioxide-co2-illustration-save-260nw-2284860295.jpg">
+  </div>
+</div>
+
+ <div id="ingles" class="section">
+  <h1>English</h1>
+
+  <p>In the English section, we work on topics related to paleoclimatology, with activities such as a timeline, a glossary of words, and a comic.</p>
+
+  <div style="padding: 15px; background-color: #f5f5f5; border-radius: 8px; margin-top: 15px;">
+    <h2>Paleoclimatology Project</h2>
+
+    <p><b>Paleoclimatology</b> is the study of Earth’s past climates using natural evidence such as ice cores, tree rings, sediments, and fossils. This allows scientists to understand how the climate has changed over millions of years.</p>
+
+    <p>We adapted this topic into different formats. First, we created a <b>timeline</b> where we placed important climate events—such as ice ages, volcanic eruptions, and major temperature variations—in chronological order. This helped us visualize the evolution of Earth’s climate.</p>
+
+    <p>Regarding the <b>glossary</b>, our team was not able to complete it, so we do not have base information for that section.</p>
+
+    <p>We also created a <b>comic</b> using illustrations and short dialogues to explain how scientists study ancient climates. This made the topic easier and more enjoyable to understand.</p>
+  </div>
+
+  <div class="imagenes-materia">
+    <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOxoGi7nJZfNJuzsCMWWSXH8QtHrV3Je95g1-qdFB-PF9ipfrK2KAZwAkOW-XYL15Hx3a3jaDodsC81SDpARY3F8sI5Y7LuQ39Rw12HyRiNsTk=w105-h70-c">
+    <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBP6DlkFITNAkE426DhvIosr6XYQljzPmLivYUHj9GJUI4A2zhH9AGCLgv-b7dz67R5WQFkplu-2y2k9SMRJKI-oZnVb3T5DUgJQfqp7GvjFKwM=w105-h70-c">
+    <img src="https://via.placeholder.com/120x80">
+  </div>
+</div>
+  <!-- SECCIÓN EDUCACIÓN AMBIENTAL -->
+  <div id="educacion-ambiental" class="section">
+  <h1>Educación Ambiental</h1>
+  <p>En educacion ambiental hemos visto temas muy importantes sobre como afecta el cambio climático al mundo con el pasar de los años.</p>
+
+  <h2>Paleoclimatología y lo que aprendimos en Educación Ambiental</h2>
+  <p>En la materia de Educación Ambiental aprendimos cómo el clima ha cambiado a través del tiempo y cómo la paleoclimatología nos ayuda a comprender mejor los ciclos naturales del planeta. Vimos que la Tierra ha pasado por periodos fríos, cálidos, glaciaciones y etapas de cambio extremo, los cuales han quedado registrados en diferentes elementos de la naturaleza.</p>
+
+  <p>Uno de los temas importantes fue el estudio de los anillos de los árboles. Aprendimos que cada anillo representa un año de vida del árbol, y su grosor puede indicar si ese año fue frío, cálido, seco o húmedo. Esto permite saber cómo era el clima incluso cientos de años atrás sin necesidad de tecnología moderna.</p>
+
+  <p>También observamos cómo el hielo antiguo funciona como un “archivo del clima”. El hielo de glaciares y polos atrapa pequeñas burbujas de aire que pertenecen a épocas muy antiguas. Al analizar estas burbujas, los científicos pueden conocer los niveles de gases como el CO₂, la temperatura aproximada del planeta en ese periodo y cómo era la atmósfera miles de años atrás.</p>
+
+  <p>En general, comprendimos que la paleoclimatología es una herramienta fundamental en Educación Ambiental, porque nos ayuda a comparar los cambios naturales del clima con los cambios acelerados por la actividad humana. Gracias a esto, podemos entender mejor los problemas ambientales actuales y la importancia de cuidar los recursos naturales para evitar dañar aún más el equilibrio del planeta.</p>
+
+  <div class="imagenes-materia">
+    <img src="https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2018/08/02220021/polen.jpg">
+    <img src="https://escuelamedia22.wordpress.com/wp-content/uploads/2008/05/100_1173.jpg">
+    <img src="https://i0.wp.com/triplenlace.com/wp-content/uploads/2023/04/muestreo-de-hielo-00.jpg?resize=479%2C357&ssl=1">
+  </div>
+</div>
+
+  <!-- SECCIÓN ESPAÑOL -->
+  <div id="espanol" class="section">
+    <h1>Español</h1>
+    <p>En la clase de Españo: Primero conformamos los equipos, miramos la guía para relacionarlo con la paleoclimatología, vimos la era de hielo e hicimos analisis, despues pasamos a la narrativa digítalc. Mi equipo y yo creamos una historia fantastíca sobre el ivierno adaptado a una era medieval, la historia esta en formato de audio o simplemente si la quiern leer, todo a su gusto, tambien hicimos un pequeño Quiz de 5 preguntas sobre la Paleoclimatología, espero les guste...</p>
+
+    <h2>Jugar en Kahoot</h2>
+    <p><a href="https://kahoot.it/" target="_blank">Haz clic aquí para ir a Kahoot</a></p>
+
+    <h2>Escuchar historia en audio</h2>
+    <p><a href="https://drive.google.com/uc?export=download&id=1OWKweO2k3JNJy1BuSAZemlZpaLHuHRv2" target="_blank">Haz clic aquí</a></p>
+
+    <div class="imagenes-materia">
+      <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNi3U2SlVSew6om_YlD7vK54sqRIrwudKZ7nSJf5iqpkh9mbS37BtYyqRrj6QQg3gx0fe9_-wK8PC4yap4sqNr_zJcoZGsZx2M2BnXdojuWcQ=h360">
+    </div>
+  </div>
+
+  <!-- SECCIÓN INFORMÁTICA -->
+  <div id="informatica" class="section">
+    <h1>Informática</h1>
+    <p>En informática trabajamos y aprendimos a programar HTML...</p>
+
+    <h2>1. Ciencia de datos y machine learning</h2>
+    <p>Los registros paleoclimáticos suelen ser incompletos...<br>
+    - Modelos de regresión y ML<br>
+    - Redes neuronales<br>
+    - Imputación<br>
+    - Reducción de dimensiones</p>
+
+    <h2>2. Simulación y modelización computacional</h2>
+    <p>Se crean modelos del clima del pasado...<br>
+    - Modelos numéricos<br>
+    - Simulaciones<br>
+    - Supercomputación</p>
+
+    <h2>3. Big Data y almacenamiento científico</h2>
+    <p>La paleoclimatología moderna genera datasets enormes...<br>
+    - Sistemas distribuidos<br>
+    - Formatos científicos<br>
+    - Indexado espacial/temporal</p>
+
+    <div class="imagenes-materia">
+      <img src="https://previews.123rf.com/images/violin/violin1706/violin170600054/79764754-computer-keyboard-with-weather-key-technology-background.jpg">
+      <img src="https://s7d1.scene7.com/is/image/wbcollab/adobestock_654567898_blog-816?qlt=90&fmt=webp&resMode=sharp2">
+    </div>
+  </div>
+
+  <!-- SECCIÓN EDUCACIÓN FÍSICA -->
+  <div id="fisica" class="section">
+    <h1>Educación Física</h1>
+    <p>En educación física no trabajamos directamente paleoclimatología, pero puede relacionarse...</p>
+
+    <h2>1. Adaptación Humana al Clima</h2>
+    <p>Cómo se adaptaron civilizaciones antiguas a climas fríos o secos...</p>
+
+    <h2>2. Impacto del Clima en el Deporte</h2>
+    <p>El clima afecta salud, rendimiento, contaminación, etc...</p>
+
+    <h2>3. Actividades Prácticas y Experienciales</h2>
+    <p>Senderismo, orientación, simulaciones de recolección de datos...</p>
+
+    <div class="imagenes-materia">
+      <img src="https://media.istockphoto.com/id/2153823097/es/foto/alegre-pareja-atlética-trotando-por-el-parque.jpg?s=612x612&w=0&k=20&c=MIGvttJYetacUWUCK_aV7vKFBCIWKiZBo281kSbG3sw=">
+      <img src="https://runningvillarejo.es/wp-content/uploads/2023/11/cuantos-tipos-de-calentamiento-existen.jpg">
+      <img src="https://media.istockphoto.com/id/929654528/es/foto/escena-invernal-de-un-hombre-temblando-en-una-tormenta-de-nieve.jpg?s=612x612&w=0&k=20&c=SjomyIcADWV4GZX4VKTVUPlnNL8-5nswm-ZPtbcdT7E=">
+    </div>
+  </div>
+
+</div>
+
+<script>
+function showSection(sectionId) {
+  var sections = document.querySelectorAll('.section');
+  sections.forEach(function(sec) {
+    sec.classList.remove('active');
+  });
+  document.getElementById(sectionId).classList.add('active');
+}
+</script>
+
+</body>
+</html>
+
